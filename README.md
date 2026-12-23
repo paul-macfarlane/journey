@@ -1,8 +1,11 @@
+# Update
+
+This project was replaced by https://github.com/paul-macfarlane/journeys.
+
 # Journey
 
 This is a personal project to help my Girlfriend out with her Trauma Informed Care project for Medical School.
 
-Hosted at https://journey-stories.netlify.app/
 
 ## Description
 
